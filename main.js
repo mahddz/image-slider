@@ -11,7 +11,6 @@ var sliderImages = Array.from(document.querySelectorAll(".slide-container img"))
 
 //get number of slide
 var slideNumber = sliderImages.length
-console.log(slideNumber)
 //next slide button
 nextButton.onclick = function () {
     nextSlide();
@@ -46,12 +45,12 @@ var indecatorCreateUl = document.getElementById("indecator-ul")
 var indecatorBullets = Array.from(document.querySelectorAll('#indecator-ul li'))
 
 for (let i = 0; i < indecatorBullets.length; i++) {
-    
-    indecatorBullets[i].onclick = function(){
+
+    indecatorBullets[i].onclick = function () {
         currentSlide = parseInt(this.getAttribute("data-index"))
         theChecker();
     }
-    
+
 }
 
 //call the function theChecker
@@ -70,10 +69,10 @@ function nextSlide() {
 
 //prev slide function
 function prevSlide() {
-    if (prevButton.classList.contains('disabled')){}
-        else {
-            currentSlide--;
-            theChecker();
+    if (prevButton.classList.contains('disabled')) { }
+    else {
+        currentSlide--;
+        theChecker();
     }
 
 }
