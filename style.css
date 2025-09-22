@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.slide-container {
+    margin: 10px auto;
+    width: 800px;
+    height: 240px;
+    position: relative;
+
+    img {
+        position: absolute;
+        transform: translateX(50%);
+        width: 400PX;
+        height: 220PX;
+        opacity: 0;
+        transition: opacity 1s;
+        z-index: 1;
+        border-radius: 8px;
+        -webkit-transition: opacity 1s;
+        -moz-transition: opacity 1s;
+        -ms-transition: opacity 1s;
+        -o-transition: opacity 1s;
+        -webkit-border-radius: 8px;
+        -moz-border-radius: 8px;
+        -ms-border-radius: 8px;
+        -o-border-radius: 8px;
+}
+
+    img.active {
+        opacity: 1;
+    }
+
+    .slide-number {
+        position: absolute;
+        background-color: #777;
+        right: 26%;
+        top: 10px;
+        color: #fff;
+        padding: 5px 10px;
+        font-size: 15px;
+        font-weight: bold;
+        z-index: 2;
+        border-radius: 6px;
+        -webkit-border-radius: 6px;
+        -moz-border-radius: 6px;
+        -ms-border-radius: 6px;
+        -o-border-radius: 6px;
+    }
+
+
+}
+
+.slider-controle {
+    width: 800px;
+    margin: auto;
+
+    .prev,
+    .next {
+        background-color: #009688;
+        cursor: pointer;
+        color: #fff;
+        font-size: 20px;
+        border-radius: 6px;
+        text-align: center;
+        padding: 5px;
+        user-select: none;
+        width: 20%;
+        -webkit-border-radius: 6px;
+        -moz-border-radius: 6px;
+        -ms-border-radius: 6px;
+        -o-border-radius: 6px;
+    }
+
+    .prev {
+        float: left;
+    }
+
+    .next {
+        float: right;
+    }
+
+    .prev.disabled,
+    .next.disabled {
+        background-color: rgba(0, 150, 136, 0.5);
+        cursor: no-drop;
+    }
+
+    .indecators {
+        width: 60%;
+        float: left;
+
+        ul {
+            list-style: none;
+            margin: 0;
+            text-align: center;
+
+            li {
+                display: inline-block;
+                background-color: #ccc;
+                color: #333;
+                font-weight: bold;
+                width: 28px;
+                height: 28px;
+                border-radius: 4px;
+                cursor: pointer;
+                margin: 0 2px;
+                line-height: 28px;
+                -webkit-border-radius: 4px;
+                -moz-border-radius: 4px;
+                -ms-border-radius: 4px;
+                -o-border-radius: 4px;
+            }
+
+            li.active {
+                background-color: #009688;
+                color: whi;
+            }
+
+        }
+
+    }
+
+
+
+
+
+}
